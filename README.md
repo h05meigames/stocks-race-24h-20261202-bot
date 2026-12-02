@@ -24,7 +24,7 @@ Every decision uses only closes the harness has already sent; the bot is fully d
 node cli/makefun.mjs grade-local --kit <kit-dir> --bot . --driver process
 ```
 
-Dev window (1,440 bars, 24 h): **net PnL +2.66 USDC, 23 trades, max drawdown 0.86%** (offline model; see the grade output for the official local grade). Dev gate passed (net PnL > 0) and guardrails met (≥ 20 trades, drawdown ≤ 25%).
+Dev window (1,440 bars, 24 h), official local grade (`grade-local --driver process`, two executions, L1 regrade reproduced byte for byte): **net PnL +2.656776 USDC, 23 trades (all NVDAX — the only asset whose 75-bar dip ever reached 80 bps on this window), win rate 0.545, max drawdown 0.8647%, fees 5.531767 USDC, 0 rejected**. Dev gate passed (net PnL > 0) and guardrails met (≥ 20 trades, drawdown ≤ 25%).
 
 ## Referral
 
